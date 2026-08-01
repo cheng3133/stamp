@@ -1,0 +1,184 @@
+[
+  {
+    "id": "nanjing",
+    "city": "南京",
+    "team": "南京队",
+    "tag": "六朝古都，绿茵新章",
+    "keywords": [
+      "紫金山",
+      "城墙",
+      "省会声量"
+    ],
+    "image": "stamps/01_nanjing.webp",
+    "collected": false,
+    "description": "南京的纪念邮票以紫金山、城墙与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "suzhou",
+    "city": "苏州",
+    "team": "苏州队",
+    "tag": "水巷园林，红韵绿茵",
+    "keywords": [
+      "园林",
+      "水乡",
+      "江南"
+    ],
+    "image": "stamps/02_suzhou.webp",
+    "collected": false,
+    "description": "苏州的纪念邮票以园林、水乡与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "wuxi",
+    "city": "无锡",
+    "team": "无锡队",
+    "tag": "太湖樱雨，绿茵破浪",
+    "keywords": [
+      "太湖",
+      "樱花",
+      "水城"
+    ],
+    "image": "stamps/03_wuxi.webp",
+    "collected": false,
+    "description": "无锡的纪念邮票以太湖、樱花与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "changzhou",
+    "city": "常州",
+    "team": "常州队",
+    "tag": "龙城奔腾，青春开踢",
+    "keywords": [
+      "龙城",
+      "恐龙园",
+      "活力"
+    ],
+    "image": "stamps/04_changzhou.webp",
+    "collected": false,
+    "description": "常州的纪念邮票以龙城、恐龙园与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "zhenjiang",
+    "city": "镇江",
+    "team": "镇江队",
+    "tag": "江天山寺，一球入画",
+    "keywords": [
+      "金山寺",
+      "长江",
+      "山水"
+    ],
+    "image": "stamps/05_zhenjiang.webp",
+    "collected": false,
+    "description": "镇江的纪念邮票以金山寺、长江与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "yangzhou",
+    "city": "扬州",
+    "team": "扬州队",
+    "tag": "烟柳画桥，水韵主场",
+    "keywords": [
+      "瘦西湖",
+      "五亭桥",
+      "运河"
+    ],
+    "image": "stamps/06_yangzhou.webp",
+    "collected": false,
+    "description": "扬州的纪念邮票以瘦西湖、五亭桥与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "taizhou",
+    "city": "泰州",
+    "team": "泰州队",
+    "tag": "戏韵水城，冠军高光",
+    "keywords": [
+      "凤城河",
+      "梅兰芳",
+      "冠军"
+    ],
+    "image": "stamps/07_taizhou.webp",
+    "collected": false,
+    "description": "泰州的纪念邮票以凤城河、梅兰芳与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "nantong",
+    "city": "南通",
+    "team": "南通队",
+    "tag": "江海潮涌，全城主场",
+    "keywords": [
+      "江海",
+      "狼山",
+      "港口"
+    ],
+    "image": "stamps/08_nantong.webp",
+    "collected": false,
+    "description": "南通的纪念邮票以江海、狼山与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "xuzhou",
+    "city": "徐州",
+    "team": "徐州队",
+    "tag": "楚汉风云，彭城开战",
+    "keywords": [
+      "楚汉",
+      "云龙湖",
+      "汉文化"
+    ],
+    "image": "stamps/09_xuzhou.webp",
+    "collected": false,
+    "description": "徐州的纪念邮票以楚汉、云龙湖与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "huaian",
+    "city": "淮安",
+    "team": "淮安队",
+    "tag": "运河相连，古城入场",
+    "keywords": [
+      "运河",
+      "河下古镇",
+      "美食"
+    ],
+    "image": "stamps/10_huaian.webp",
+    "collected": false,
+    "description": "淮安的纪念邮票以运河、河下古镇与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "yancheng",
+    "city": "盐城",
+    "team": "盐城队",
+    "tag": "黄海湿地，绿茵飞翔",
+    "keywords": [
+      "丹顶鹤",
+      "麋鹿",
+      "湿地"
+    ],
+    "image": "stamps/11_yancheng.webp",
+    "collected": false,
+    "description": "盐城的纪念邮票以丹顶鹤、麋鹿与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "lianyungang",
+    "city": "连云港",
+    "team": "连云港队",
+    "tag": "山海大圣，港城起势",
+    "keywords": [
+      "花果山",
+      "海港",
+      "大圣"
+    ],
+    "image": "stamps/12_lianyungang.webp",
+    "collected": false,
+    "description": "连云港的纪念邮票以花果山、海港与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  },
+  {
+    "id": "suqian",
+    "city": "宿迁",
+    "team": "宿迁队",
+    "tag": "项王故里，骆马湖畔",
+    "keywords": [
+      "项王故里",
+      "骆马湖",
+      "酒都"
+    ],
+    "image": "stamps/13_suqian.webp",
+    "collected": false,
+    "description": "宿迁的纪念邮票以项王故里、骆马湖与足球意象为主线，呈现这座城市在苏超叙事中的独特气质。"
+  }
+]

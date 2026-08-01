@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f2efe3">
+  <title>抽取一枚苏超城市纪念邮票</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%23215d42'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='38' fill='%23f5f1e5'%3E邮%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="experience" aria-labelledby="page-title">
+    <header class="masthead">
+      <p class="eyebrow"><span aria-hidden="true"></span> JIANGSU · CITY STAMPS <span aria-hidden="true"></span></p>
+      <h1 id="page-title">抽取一枚苏超城市纪念邮票</h1>
+      <p class="subtitle">十三座城市，十三种绿茵记忆</p>
+    </header>
+
+    <section class="draw-stage" aria-live="polite">
+      <div class="stamp-panel">
+        <button class="mystery-card" id="stamp-card" type="button" aria-label="点击抽取一枚城市纪念邮票">
+          <span class="perforated-frame" aria-hidden="true">
+            <span class="card-ornament">JS</span>
+            <span class="card-ball"></span>
+            <span class="card-prompt">点击抽取</span>
+            <span class="card-index">01—13</span>
+          </span>
+        </button>
+
+        <figure class="result-frame" id="result-frame" hidden>
+          <div class="image-shell">
+            <img id="stamp-image" alt="" decoding="async">
+            <div class="image-placeholder" id="image-placeholder" hidden>
+              <span aria-hidden="true">邮</span>
+              <p>邮票图片暂未载入</p>
+            </div>
+          </div>
+          <figcaption id="stamp-caption"></figcaption>
+        </figure>
+      </div>
+
+      <article class="info-panel" id="info-panel">
+        <div class="intro-copy" id="intro-copy">
+          <p class="section-label">CITY MEMORY · 2026</p>
+          <h2>一封来自绿茵场的信</h2>
+          <p>点击抽取，看看哪座城市点亮你的苏超记忆。</p>
+          <div class="postal-mark" aria-hidden="true">
+            <span>江苏</span><small>十三城</small>
+          </div>
+        </div>
+
+        <div class="city-copy" id="city-copy" hidden>
+          <p class="section-label">本次抽中 · <span id="city-number"></span></p>
+          <div class="city-heading">
+            <h2 id="city-name"></h2>
+            <span id="team-name"></span>
+          </div>
+          <p class="city-tag" id="city-tag"></p>
+          <div class="keywords" id="city-keywords" aria-label="城市关键词"></div>
+          <p class="description" id="city-description"></p>
+        </div>
+
+        <p class="draw-status" id="draw-status" role="status"></p>
+        <button class="draw-button" id="draw-button" type="button" disabled>
+          <span id="button-label">正在准备</span>
+          <span class="button-arrow" aria-hidden="true">↗</span>
+        </button>
+      </article>
+    </section>
+
+    <section class="collection" aria-labelledby="collection-title">
+      <div class="collection-heading">
+        <div>
+          <p class="section-label">COLLECTION</p>
+          <h2 id="collection-title">已点亮城市 <span id="progress-count">0 / 13</span></h2>
+        </div>
+        <button class="reset-button" id="reset-button" type="button">重置集邮</button>
+      </div>
+      <div class="progress-stamps" id="progress-stamps" aria-label="十三城集邮进度"></div>
+      <p class="complete-message" id="complete-message" hidden>十三城集齐，苏超记忆点亮江苏。</p>
+    </section>
+
+    <div class="error-toast" id="error-toast" role="alert" hidden></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
